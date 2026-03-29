@@ -1,0 +1,41 @@
+{
+  "name": "lhg-football-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:fetch": "tsx ./tools/cli/fetch-season.ts",
+    "data:normalize": "tsx ./tools/cli/normalize-season.ts",
+    "data:build-teams": "tsx ./tools/cli/build-teams.ts",
+    "import:lhfb": "tsx ./tools/cli/import-lhfb.ts"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-cloudflare": "latest",
+    "@sveltejs/kit": "latest",
+    "@sveltejs/vite-plugin-svelte": "latest",
+    "@types/node": "latest",
+    "@typescript-eslint/eslint-plugin": "latest",
+    "@typescript-eslint/parser": "latest",
+    "eslint": "latest",
+    "eslint-plugin-svelte": "latest",
+    "globals": "latest",
+    "svelte": "latest",
+    "svelte-check": "latest",
+    "tsx": "latest",
+    "tslib": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "vitest": "latest",
+    "wrangler": "latest"
+  },
+  "dependencies": {
+    "zod": "latest"
+  }
+}
