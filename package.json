@@ -17,6 +17,7 @@
     "import:lhfb": "tsx ./tools/cli/import-lhfb.ts"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@sveltejs/adapter-cloudflare": "latest",
     "@sveltejs/kit": "latest",
     "@sveltejs/vite-plugin-svelte": "latest",
@@ -28,8 +29,8 @@
     "globals": "latest",
     "svelte": "latest",
     "svelte-check": "latest",
-    "tsx": "latest",
     "tslib": "latest",
+    "tsx": "latest",
     "typescript": "latest",
     "vite": "latest",
     "vitest": "latest",
